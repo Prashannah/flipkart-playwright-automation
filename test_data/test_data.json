@@ -1,0 +1,26 @@
+{
+  "valid_products": [
+    "iPhone",
+    "laptop",
+    "headphones"
+  ],
+  "invalid_products": [
+    "zzzznonexistentproduct987654321"
+  ],
+  "empty_search": "",
+  "categories": [
+    "Mobiles",
+    "Men",
+    "Electronics"
+  ],
+  "product": {
+    "title": "Apple iPhone 17"
+  },
+  "login": {
+    "empty": "",
+    "invalid_phone_numbers": [
+      "12",
+      "abc"
+    ]
+  }
+}
